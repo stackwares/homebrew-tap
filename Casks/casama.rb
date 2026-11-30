@@ -4,7 +4,7 @@ cask "casama" do
 
   url "https://github.com/casama-ai/casama-releases/releases/download/v#{version}/Casama-#{version}-macos.dmg"
   name "Casama"
-  desc "Self-hostable home for AI teammates with their own computers"
+  desc "AI agent and assistant that does real tasks on its own computer"
   homepage "https://casama.ai/"
 
   livecheck do
