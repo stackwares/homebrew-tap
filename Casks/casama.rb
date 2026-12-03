@@ -1,6 +1,6 @@
 cask "casama" do
   version "0.1.0"
-  sha256 "066231c1ebaabc5e9c083c5c07c89fd489d16616d72a0159c39991e5dbb18c4e"
+  sha256 "f48cf37ee4fe4f603ee8ba46b653a2439f7a2bd119ed046808b6267ddb7d5750"
 
   url "https://github.com/casama-ai/casama-releases/releases/download/v#{version}/Casama-#{version}-macos.dmg"
   name "Casama"
